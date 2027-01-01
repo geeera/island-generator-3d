@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Island generator</title>
+  <meta name="description" content="Type a name and get an island: mountains, a forest, a village and a lighthouse, by day and by night." />
+  <link rel="icon" href="data:," />
+</head>
+<body>
+  <canvas id="scene" aria-label="A 3D island. Drag to look around."></canvas>
+  <header>
+    <p>Pet project. Every name makes its own island.</p>
+    <h1><input id="name" maxlength="24" spellcheck="false" autocomplete="off" aria-label="Name of the island" /></h1>
+    <p id="facts" aria-live="polite"></p>
+  </header>
+  <div class="panel">
+    <button id="another" type="button">Another island</button>
+    <label for="hills">Mountains<input id="hills" type="range" min="0" max="1" step="0.05" value="0.55" /></label>
+    <label for="forest">Forest<input id="forest" type="range" min="0" max="1" step="0.05" value="0.6" /></label>
+    <label for="hour" class="time"><span>Time <output id="clock" for="hour"></output></span><input id="hour" type="range" min="0" max="24" step="0.05" value="15.6" /></label>
+    <button id="play" type="button" aria-pressed="false">Play the day</button>
+  </div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
